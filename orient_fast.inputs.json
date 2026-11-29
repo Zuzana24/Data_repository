@@ -1,0 +1,4 @@
+{
+  "OrientAssemblyFast.assembly_fasta": "gs://YOUR-BUCKET/test_assembly.fasta",
+  "OrientAssemblyFast.reference_fasta": "gs://YOUR-BUCKET/chr22.fa"
+}

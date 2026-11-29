@@ -1,0 +1,12 @@
+version: 1.2
+workflows:
+  - name: OrientAssemblySlow
+    subclass: WDL
+    primaryDescriptorPath: /orient_slow.wdl
+    testParameterFiles:
+      - /orient_slow.inputs.json
+  - name: OrientAssemblyFast
+    subclass: WDL
+    primaryDescriptorPath: /orient_fast.wdl
+    testParameterFiles:
+      - /orient_fast.inputs.json
