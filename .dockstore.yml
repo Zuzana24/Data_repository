@@ -1,7 +1,12 @@
 version: 1.2
 workflows:
-  - name: AssemblyT2TReport
+  - name: OrientAssemblySlow
     subclass: WDL
-    primaryDescriptorPath: /assembly_t2t_report.wdl
+    primaryDescriptorPath: /orient_slow.wdl
     testParameterFiles:
-      - /assembly_t2t_report.inputs.json
+      - /orient_slow.inputs.json
+  - name: OrientAssemblyFast
+    subclass: WDL
+    primaryDescriptorPath: /orient_fast.wdl
+    testParameterFiles:
+      - /orient_fast.inputs.json
